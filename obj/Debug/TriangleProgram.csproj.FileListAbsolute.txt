@@ -1,0 +1,15 @@
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\bin\Debug\TriangleProgram.exe.config
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\bin\Debug\TriangleProgram.exe
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\bin\Debug\TriangleProgram.pdb
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\obj\Debug\TriangleProgram.csproj.AssemblyReference.cache
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\obj\Debug\MainWindow.g.cs
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\obj\Debug\App.g.cs
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\obj\Debug\TriangleProgram_MarkupCompile.cache
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\obj\Debug\TriangleProgram_MarkupCompile.lref
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\obj\Debug\MainWindow.baml
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\obj\Debug\TriangleProgram.g.resources
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\obj\Debug\TriangleProgram.Properties.Resources.resources
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\obj\Debug\TriangleProgram.csproj.GenerateResource.cache
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\obj\Debug\TriangleProgram.csproj.CoreCompileInputs.cache
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\obj\Debug\TriangleProgram.exe
+C:\Users\Илья\source\repos\TriangleProgram\TriangleProgram\obj\Debug\TriangleProgram.pdb

@@ -1,0 +1,38 @@
+﻿<Window x:Class="TriangleProgram.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TriangleProgram"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" MinHeight="450" MinWidth="800">
+    <Grid Background="Moccasin">
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="1">
+            <TextBlock Text="Введите длины сторон треугольника" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="White" FontSize="35" FontWeight="Bold" Name="textForUser"/>
+        </Grid>
+
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <TextBox Margin="15" Grid.Column="0" HorizontalContentAlignment="Center" Name="fSide" FontSize="30" PreviewTextInput="CheckNumbers"/>
+            <TextBox Margin="15" Grid.Column="1" HorizontalContentAlignment="Center" Name="sSide" FontSize="30" PreviewTextInput="CheckNumbers"/>
+            <TextBox Margin="15" Grid.Column="2" HorizontalContentAlignment="Center" Name="tSide" FontSize="30" PreviewTextInput="CheckNumbers"/>
+        </Grid>
+
+        <Grid Grid.Row="3">
+            <Button Margin="200, 10, 200, 10" Background="LightYellow" Name="resultButton" Content="Проверить" FontSize="30" Click="resultButton_Click"/>
+        </Grid>
+    </Grid>
+</Window>
