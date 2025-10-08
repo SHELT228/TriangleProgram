@@ -26,9 +26,9 @@
                 <ColumnDefinition/>
             </Grid.ColumnDefinitions>
 
-            <TextBox Margin="15" Grid.Column="0" HorizontalContentAlignment="Center" Name="fSide" FontSize="30" PreviewTextInput="CheckNumbers"/>
-            <TextBox Margin="15" Grid.Column="1" HorizontalContentAlignment="Center" Name="sSide" FontSize="30" PreviewTextInput="CheckNumbers"/>
-            <TextBox Margin="15" Grid.Column="2" HorizontalContentAlignment="Center" Name="tSide" FontSize="30" PreviewTextInput="CheckNumbers"/>
+            <TextBox Margin="15" Grid.Column="0" HorizontalContentAlignment="Center" Name="fSide" FontSize="30"/>
+            <TextBox Margin="15" Grid.Column="1" HorizontalContentAlignment="Center" Name="sSide" FontSize="30"/>
+            <TextBox Margin="15" Grid.Column="2" HorizontalContentAlignment="Center" Name="tSide" FontSize="30"/>
         </Grid>
 
         <Grid Grid.Row="3">

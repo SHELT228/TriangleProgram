@@ -30,39 +30,37 @@ namespace TriangleProgram
             fSide.Visibility = Visibility.Hidden;
             sSide.Visibility = Visibility.Hidden;
             tSide.Visibility = Visibility.Hidden;
-            Grid.SetRow(textForUser, 0);
         }
 
         private void resultButton_Click(object sender, RoutedEventArgs e)
         {
             double a, b, c;
-            a = double.Parse(fSide.Text);
-            b = double.Parse(sSide.Text);
-            c = double.Parse(tSide.Text);
 
-            if (a + b < c || a + c < b || b + c < a) {
-                hideAndMove();
-                textForUser.Text = "Такого треугольника не существует";
-            } else if (a == b && b == c && a == c)
+            if (double.TryParse(fSide.Text, out a) && double.TryParse(sSide.Text, out b) && double.TryParse(tSide.Text, out c))
             {
-                hideAndMove();
-                textForUser.Text = "Треугольник равносторонний";
-            } else if (a == b || b == c || a == c)
-            {
-                hideAndMove();
-                textForUser.Text = "Треугольник равнобедренный";
+                if (a + b < c || a + c < b || b + c < a)
+                {
+                    hideAndMove();
+                    textForUser.Text = "Такого треугольника не существует";
+                }
+                else if (a == b && b == c && a == c)
+                {
+                    hideAndMove();
+                    textForUser.Text = "Треугольник равносторонний";
+                }
+                else if (a == b || b == c || a == c)
+                {
+                    hideAndMove();
+                    textForUser.Text = "Треугольник равнобедренный";
+                }
+                else
+                {
+                    hideAndMove();
+                    textForUser.Text = "Треугольник разносторонний";
+                }
             } else
             {
-                hideAndMove();
-                textForUser.Text = "Треугольник разносторонний";
-            }
-        }
-
-        private void CheckNumbers(object sender, TextCompositionEventArgs e)
-        {
-            if (!float.TryParse(e.Text, out _))
-            {
-                e.Handled = true;
+                MessageBox.Show("Ошибка преобразования в цифры");
             }
         }
     }
