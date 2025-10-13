@@ -38,7 +38,7 @@ namespace TriangleProgram
 
             if (double.TryParse(fSide.Text, out a) && double.TryParse(sSide.Text, out b) && double.TryParse(tSide.Text, out c))
             {
-                if (a + b < c || a + c < b || b + c < a)
+                if (a + b < c || a + c < b || b + c < a || a <= 0 || b <= 0 || c <= 0)
                 {
                     hideAndMove();
                     textForUser.Text = "Такого треугольника не существует";
